@@ -1,7 +1,9 @@
-- she/them; fullstack dev
+- she/them,he,all,they,; fullstack dev
 - experience:
   - Lua (2 years)
   - Javascript (2 years)
   - C# (3 years)
   - HTML/CSS (2 years)
   - GDScript (<1 year)
+- beginner in scratch
+  - avid gemini pro user
